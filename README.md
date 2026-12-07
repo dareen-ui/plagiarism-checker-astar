@@ -65,6 +65,6 @@ A\* expands about half as many nodes as UCS and always finds the same cost.
 
 Our changes: word-level actions and costs, the heuristic for words, node counting, preprocessing, the similarity score and verdict, the test texts and the A\* vs UCS experiment.
 
-## Maintainer
+## Author
 
-Maintained by Dareen Al-Alyani.
+**Dareen Al-Alyani**: project idea and lead developer.
